@@ -49,11 +49,10 @@ class Solution:
             if nums[i] == 0:
                 (nums[i], nums[l]) = (nums[l], nums[i])
                 l = l + 1
-                i = i + 1
+                i = i + 1  # 这里必须有,因为要让l在i的左边
             elif nums[i] == 2:
                 (nums[i], nums[r]) = (nums[r], nums[i])
                 r = r - 1
-                i = i + 1
             else:
                 i = i + 1
 
@@ -61,8 +60,8 @@ class Solution:
 # leetcode submit region end(Prohibit modification and deletion)
 
 if __name__ == '__main__':
-    # nums = [2, 0, 2, 1, 1, 0]
-    nums = [1, 2, 0]
+    nums = [2, 0, 2, 1, 1, 0]
+    # nums = [1, 2, 0]
     solution = Solution()
     solution.sortColors(nums)
     for x in nums:

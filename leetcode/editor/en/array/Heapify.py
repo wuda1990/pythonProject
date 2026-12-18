@@ -1,3 +1,4 @@
+# parameter i is the root of this subtree, heapify() guarantee that this subtree is a legal heap
 def heapify(arr, N, i):
     lc = 2 * i + 1
     rc = 2 * i + 2
